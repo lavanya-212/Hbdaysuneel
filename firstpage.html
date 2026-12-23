@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, Mr. CA Venkata Suneel Garu ❤️</title>
+
+<link rel="stylesheet" href="stylepage.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- Birthday Title -->
+
+    <h1 class="birthday-title">
+        Happy Birthday ♡
+    </h1>
+
+    <!-- Name -->
+
+    <h2 class="name-title">
+        Mr. CA Venkata Suneel Garu ❤️
+    </h2>
+
+    <!-- Heartfelt Subtitle -->
+
+    <p class="subtitle">
+        Some journeys end, but their memories stay forever... ♡
+    </p>
+
+    <!-- Countdown -->
+
+    <div class="countdown-boxes">
+
+        <div class="time-box">
+            <div class="icon">📅</div>
+            <span id="days">0</span>
+            <p>Days</p>
+        </div>
+
+        <div class="time-box">
+            <div class="icon">🕒</div>
+            <span id="hours">0</span>
+            <p>Hours</p>
+        </div>
+
+        <div class="time-box">
+            <div class="icon">⏳</div>
+            <span id="minutes">0</span>
+            <p>Minutes</p>
+        </div>
+
+        <div class="time-box">
+            <div class="icon">❤️</div>
+            <span id="seconds">0</span>
+            <p>Seconds</p>
+        </div>
+
+    </div>
+
+    <!-- Birthday Surprise Button -->
+
+    <button onclick="window.location.href='secondpage.html'">
+        💌 A Message From My Heart ❤️
+    </button>
+
+</div>
+
+<!-- Birthday Countdown Script -->
+
+<script>
+
+/*
+ Replace this date with Suneel Garu's
+ actual upcoming birthday.
+*/
+
+const birthday = new Date("December 25, 2026 00:00:00").getTime();
+
+function updateCountdown() {
+
+    const now = new Date().getTime();
+
+    const distance = Math.max(0, birthday - now);
+
+    const days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24)) /
+        (1000 * 60 * 60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000 * 60 * 60)) /
+        (1000 * 60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000 * 60)) / 1000
+    );
+
+    document.getElementById("days").textContent = days;
+
+    document.getElementById("hours").textContent = hours;
+
+    document.getElementById("minutes").textContent = minutes;
+
+    document.getElementById("seconds").textContent = seconds;
+
+}
+
+updateCountdown();
+
+setInterval(updateCountdown, 1000);
+
+</script>
+<script src="scriptpage.js"></script>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="musicpage.js"></script>
+</body>
+</html>
